@@ -1,2 +1,4 @@
 # first_github
 我的第一个GitHub仓库
+
+我正在学习如何使用Github。
